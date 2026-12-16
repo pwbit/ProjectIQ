@@ -127,6 +127,47 @@
                     </row>
                   </rows>
                 </section>
+                <section name="supplier_kpis" showlabel="true" showbar="false" columns="2" id="{ea0b11a7-4b8d-52b4-b5f9-7ee1c490446c}">
+                  <labels>
+                    <label description="Lieferanten-KPIs" languagecode="1031" />
+                    <label description="Supplier KPIs" languagecode="1033" />
+                    <label description="KPI fournisseur" languagecode="1036" />
+                    <label description="KPI fornitore" languagecode="1040" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{3e089476-dc2d-5fee-959e-16732735fdd2}">
+                        <labels>
+                          <label description="On-Time Delivery" languagecode="1033" />
+                          <label description="Consegna puntuale (On-Time Delivery)" languagecode="1040" />
+                          <label description="Liefertreue (On-Time Delivery)" languagecode="1031" />
+                          <label description="Livraison à temps (On-Time Delivery)" languagecode="1036" />
+                        </labels>
+                        <control id="op365_otd" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otd" />
+                      </cell>
+                      <cell id="{9c0ea06a-e8e3-5fcc-81dc-83d724917963}">
+                        <labels>
+                          <label description="On-Time In-Full" languagecode="1033" />
+                          <label description="Puntuale e completa (On-Time In-Full)" languagecode="1040" />
+                          <label description="Pünktlich und vollständig (On-Time In-Full)" languagecode="1031" />
+                          <label description="À temps et complet (On-Time In-Full)" languagecode="1036" />
+                        </labels>
+                        <control id="op365_otif" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otif" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4fca0910-904d-5851-9809-90cb62237b5b}">
+                        <labels>
+                          <label description="Total Cost of Ownership" languagecode="1033" />
+                          <label description="Costo totale di possesso (TCO)" languagecode="1040" />
+                          <label description="Gesamtbetriebskosten (TCO)" languagecode="1031" />
+                          <label description="Coût total de possession (TCO)" languagecode="1036" />
+                        </labels>
+                        <control id="op365_tco" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_tco" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
                 <section name="address" showlabel="true" showbar="false" columns="2" id="{1be5e8f6-1170-58b5-8697-f2d1384e5313}">
                   <labels>
                     <label description="Adresse" languagecode="1031" />

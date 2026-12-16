@@ -98,6 +98,18 @@ L'onglet **Documents** liste les **documents de conformité** du fournisseur et 
 
 Les compteurs ne comptent que les documents **approuvés** et sont mis à jour à chaque modification d'un document et chaque matin par le flux **Daily document expiry** (voir [Expiration et e-mails](#expiration-et-e-mails)).
 
+### KPI du fournisseur
+
+La section **Supplier KPIs** de l'onglet **Summary** (formulaire Supplier uniquement) enregistre trois indicateurs de performance, afin que les acheteurs puissent comparer les fournisseurs sur la même échelle. Chacun est un nombre de **0** à **100**, avec au plus deux décimales, saisi par l'acheteur ; Dataverse refuse une valeur hors de cet intervalle.
+
+| Champ | Signification |
+|---|---|
+| **On-Time Delivery** | Part des livraisons reçues à la date promise (OTD, livraison à temps) |
+| **On-Time In-Full** | Part des livraisons reçues à la date promise avec toute la quantité commandée (OTIF, à temps et complet) |
+| **Total Cost of Ownership** | Évaluation du coût total des achats auprès du fournisseur : prix, logistique, qualité et service (TCO, coût total de possession) |
+
+Les champs sont facultatifs et ne sont pas calculés par l'application : mettez-les à jour à chaque évaluation du fournisseur.
+
 ### Documents du fournisseur
 
 Un document fournisseur enregistre une pièce de conformité que vous devez conserver : DURC (attestation italienne de régularité sociale), extrait du registre du commerce, certifications, polices d'assurance, contrats, etc. Les documents sont saisis par votre personnel ou déposés par le fournisseur dans le [portail fournisseurs](supplier-portal.md#documents-dentreprise) ; dans les deux cas, c'est l'acheteur qui décide si un document est valable.

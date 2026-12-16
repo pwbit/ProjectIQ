@@ -781,6 +781,98 @@
             <Description description="Lingua per documenti ed e-mail inviati all'account" languagecode="1040" />
           </Descriptions>
         </attribute>
+        <attribute PhysicalName="op365_Otd">
+          <Type>decimal</Type>
+          <Name>op365_otd</Name>
+          <LogicalName>op365_otd</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <DisplayMask>ValidForAdvancedFind|ValidForForm|ValidForGrid</DisplayMask>
+          <ImeMode>disabled</ImeMode>
+          <ValidForUpdateApi>1</ValidForUpdateApi>
+          <ValidForReadApi>1</ValidForReadApi>
+          <ValidForCreateApi>1</ValidForCreateApi>
+          <IsCustomField>1</IsCustomField>
+          <IsAuditEnabled>1</IsAuditEnabled>
+          <IsSecured>0</IsSecured>
+          <IntroducedVersion>1.0.1.2</IntroducedVersion>
+          <IsCustomizable>1</IsCustomizable>
+          <IsRenameable>1</IsRenameable>
+          <CanModifySearchSettings>1</CanModifySearchSettings>
+          <CanModifyRequirementLevelSettings>1</CanModifyRequirementLevelSettings>
+          <CanModifyAdditionalSettings>1</CanModifyAdditionalSettings>
+          <SourceType>0</SourceType>
+          <IsGlobalFilterEnabled>0</IsGlobalFilterEnabled>
+          <IsSortableEnabled>0</IsSortableEnabled>
+          <CanModifyGlobalFilterSettings>1</CanModifyGlobalFilterSettings>
+          <CanModifyIsSortableSettings>1</CanModifyIsSortableSettings>
+          <IsDataSourceSecret>0</IsDataSourceSecret>
+          <AutoNumberFormat></AutoNumberFormat>
+          <IsSearchable>0</IsSearchable>
+          <IsFilterable>0</IsFilterable>
+          <IsRetrievable>0</IsRetrievable>
+          <IsLocalizable>0</IsLocalizable>
+          <MinValue>0</MinValue>
+          <MaxValue>100</MaxValue>
+          <Accuracy>2</Accuracy>
+          <displaynames>
+            <displayname description="On-Time Delivery" languagecode="1033" />
+            <displayname description="Liefertreue (On-Time Delivery)" languagecode="1031" />
+            <displayname description="Livraison à temps (On-Time Delivery)" languagecode="1036" />
+            <displayname description="Consegna puntuale (On-Time Delivery)" languagecode="1040" />
+          </displaynames>
+          <Descriptions>
+            <Description description="Supplier KPI from 0 to 100: share of deliveries received by the promised date" languagecode="1033" />
+            <Description description="Lieferanten-KPI von 0 bis 100: Anteil der zum zugesagten Termin erhaltenen Lieferungen" languagecode="1031" />
+            <Description description="KPI fournisseur de 0 à 100 : part des livraisons reçues à la date promise" languagecode="1036" />
+            <Description description="KPI fornitore da 0 a 100: quota di consegne ricevute entro la data promessa" languagecode="1040" />
+          </Descriptions>
+        </attribute>
+        <attribute PhysicalName="op365_Otif">
+          <Type>decimal</Type>
+          <Name>op365_otif</Name>
+          <LogicalName>op365_otif</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <DisplayMask>ValidForAdvancedFind|ValidForForm|ValidForGrid</DisplayMask>
+          <ImeMode>disabled</ImeMode>
+          <ValidForUpdateApi>1</ValidForUpdateApi>
+          <ValidForReadApi>1</ValidForReadApi>
+          <ValidForCreateApi>1</ValidForCreateApi>
+          <IsCustomField>1</IsCustomField>
+          <IsAuditEnabled>1</IsAuditEnabled>
+          <IsSecured>0</IsSecured>
+          <IntroducedVersion>1.0.1.2</IntroducedVersion>
+          <IsCustomizable>1</IsCustomizable>
+          <IsRenameable>1</IsRenameable>
+          <CanModifySearchSettings>1</CanModifySearchSettings>
+          <CanModifyRequirementLevelSettings>1</CanModifyRequirementLevelSettings>
+          <CanModifyAdditionalSettings>1</CanModifyAdditionalSettings>
+          <SourceType>0</SourceType>
+          <IsGlobalFilterEnabled>0</IsGlobalFilterEnabled>
+          <IsSortableEnabled>0</IsSortableEnabled>
+          <CanModifyGlobalFilterSettings>1</CanModifyGlobalFilterSettings>
+          <CanModifyIsSortableSettings>1</CanModifyIsSortableSettings>
+          <IsDataSourceSecret>0</IsDataSourceSecret>
+          <AutoNumberFormat></AutoNumberFormat>
+          <IsSearchable>0</IsSearchable>
+          <IsFilterable>0</IsFilterable>
+          <IsRetrievable>0</IsRetrievable>
+          <IsLocalizable>0</IsLocalizable>
+          <MinValue>0</MinValue>
+          <MaxValue>100</MaxValue>
+          <Accuracy>2</Accuracy>
+          <displaynames>
+            <displayname description="On-Time In-Full" languagecode="1033" />
+            <displayname description="Pünktlich und vollständig (On-Time In-Full)" languagecode="1031" />
+            <displayname description="À temps et complet (On-Time In-Full)" languagecode="1036" />
+            <displayname description="Puntuale e completa (On-Time In-Full)" languagecode="1040" />
+          </displaynames>
+          <Descriptions>
+            <Description description="Supplier KPI from 0 to 100: share of deliveries received by the promised date with the full quantity" languagecode="1033" />
+            <Description description="Lieferanten-KPI von 0 bis 100: Anteil der zum zugesagten Termin mit der vollständigen Menge erhaltenen Lieferungen" languagecode="1031" />
+            <Description description="KPI fournisseur de 0 à 100 : part des livraisons reçues à la date promise avec la quantité complète" languagecode="1036" />
+            <Description description="KPI fornitore da 0 a 100: quota di consegne ricevute entro la data promessa con la quantità completa" languagecode="1040" />
+          </Descriptions>
+        </attribute>
         <attribute PhysicalName="op365_PaymentTerms">
           <Type>nvarchar</Type>
           <Name>op365_paymentterms</Name>
@@ -1180,6 +1272,52 @@
             <Description description="Italienische Steuernummer (Codice Fiscale)" languagecode="1031" />
             <Description description="Code fiscal italien (Codice Fiscale)" languagecode="1036" />
             <Description description="Codice fiscale" languagecode="1040" />
+          </Descriptions>
+        </attribute>
+        <attribute PhysicalName="op365_Tco">
+          <Type>decimal</Type>
+          <Name>op365_tco</Name>
+          <LogicalName>op365_tco</LogicalName>
+          <RequiredLevel>none</RequiredLevel>
+          <DisplayMask>ValidForAdvancedFind|ValidForForm|ValidForGrid</DisplayMask>
+          <ImeMode>disabled</ImeMode>
+          <ValidForUpdateApi>1</ValidForUpdateApi>
+          <ValidForReadApi>1</ValidForReadApi>
+          <ValidForCreateApi>1</ValidForCreateApi>
+          <IsCustomField>1</IsCustomField>
+          <IsAuditEnabled>1</IsAuditEnabled>
+          <IsSecured>0</IsSecured>
+          <IntroducedVersion>1.0.1.2</IntroducedVersion>
+          <IsCustomizable>1</IsCustomizable>
+          <IsRenameable>1</IsRenameable>
+          <CanModifySearchSettings>1</CanModifySearchSettings>
+          <CanModifyRequirementLevelSettings>1</CanModifyRequirementLevelSettings>
+          <CanModifyAdditionalSettings>1</CanModifyAdditionalSettings>
+          <SourceType>0</SourceType>
+          <IsGlobalFilterEnabled>0</IsGlobalFilterEnabled>
+          <IsSortableEnabled>0</IsSortableEnabled>
+          <CanModifyGlobalFilterSettings>1</CanModifyGlobalFilterSettings>
+          <CanModifyIsSortableSettings>1</CanModifyIsSortableSettings>
+          <IsDataSourceSecret>0</IsDataSourceSecret>
+          <AutoNumberFormat></AutoNumberFormat>
+          <IsSearchable>0</IsSearchable>
+          <IsFilterable>0</IsFilterable>
+          <IsRetrievable>0</IsRetrievable>
+          <IsLocalizable>0</IsLocalizable>
+          <MinValue>0</MinValue>
+          <MaxValue>100</MaxValue>
+          <Accuracy>2</Accuracy>
+          <displaynames>
+            <displayname description="Total Cost of Ownership" languagecode="1033" />
+            <displayname description="Gesamtbetriebskosten (TCO)" languagecode="1031" />
+            <displayname description="Coût total de possession (TCO)" languagecode="1036" />
+            <displayname description="Costo totale di possesso (TCO)" languagecode="1040" />
+          </displaynames>
+          <Descriptions>
+            <Description description="Supplier KPI from 0 to 100: rating of the total cost of buying from the supplier (price, logistics, quality, service)" languagecode="1033" />
+            <Description description="Lieferanten-KPI von 0 bis 100: Bewertung der Gesamtkosten des Einkaufs beim Lieferanten (Preis, Logistik, Qualität, Service)" languagecode="1031" />
+            <Description description="KPI fournisseur de 0 à 100 : évaluation du coût total des achats auprès du fournisseur (prix, logistique, qualité, service)" languagecode="1036" />
+            <Description description="KPI fornitore da 0 a 100: valutazione del costo totale degli acquisti dal fornitore (prezzo, logistica, qualità, servizio)" languagecode="1040" />
           </Descriptions>
         </attribute>
         <attribute PhysicalName="op365_VatNumber">
