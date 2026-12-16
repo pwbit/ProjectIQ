@@ -5,7 +5,7 @@
     <IntroducedVersion>1.0.0.0</IntroducedVersion>
     <FormPresentation>0</FormPresentation>
     <FormActivationState>1</FormActivationState>
-    <form>
+    <form headerdensity="HighWithControls">
       <tabs>
         <tab name="summary" id="{a44dc5e5-be8e-5517-bcf5-d0b63ac799cc}" expanded="true" showlabel="true" verticallayout="true">
           <labels>
@@ -127,7 +127,7 @@
                     </row>
                   </rows>
                 </section>
-                <section name="supplier_kpis" showlabel="true" showbar="false" columns="2" id="{ea0b11a7-4b8d-52b4-b5f9-7ee1c490446c}">
+                <section name="supplier_kpis" celllabelposition="Top" showlabel="true" showbar="false" columns="3" id="{dce92d74-0e19-5e1d-ab37-f935c9fe7fea}">
                   <labels>
                     <label description="Lieferanten-KPIs" languagecode="1031" />
                     <label description="Supplier KPIs" languagecode="1033" />
@@ -136,34 +136,32 @@
                   </labels>
                   <rows>
                     <row>
-                      <cell id="{3e089476-dc2d-5fee-959e-16732735fdd2}">
+                      <cell id="{e644fe75-77ca-5ea4-85a6-0af2bc10583d}">
                         <labels>
                           <label description="On-Time Delivery" languagecode="1033" />
                           <label description="Consegna puntuale (On-Time Delivery)" languagecode="1040" />
                           <label description="Liefertreue (On-Time Delivery)" languagecode="1031" />
                           <label description="Livraison à temps (On-Time Delivery)" languagecode="1036" />
                         </labels>
-                        <control id="op365_otd" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otd" />
+                        <control id="op365_otd" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otd" disabled="true" uniqueid="{f629eb36-d181-55eb-9378-3ad05e7bfed4}" />
                       </cell>
-                      <cell id="{9c0ea06a-e8e3-5fcc-81dc-83d724917963}">
+                      <cell id="{f2f992f5-6d14-554f-b51c-51bb9512dcee}">
                         <labels>
                           <label description="On-Time In-Full" languagecode="1033" />
                           <label description="Puntuale e completa (On-Time In-Full)" languagecode="1040" />
                           <label description="Pünktlich und vollständig (On-Time In-Full)" languagecode="1031" />
                           <label description="À temps et complet (On-Time In-Full)" languagecode="1036" />
                         </labels>
-                        <control id="op365_otif" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otif" />
+                        <control id="op365_otif" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_otif" disabled="true" uniqueid="{6773d864-24e6-58a6-b29d-fc6493ca8dcb}" />
                       </cell>
-                    </row>
-                    <row>
-                      <cell id="{4fca0910-904d-5851-9809-90cb62237b5b}">
+                      <cell id="{b4a57f5d-e84f-565d-96ad-449100281fe8}">
                         <labels>
                           <label description="Total Cost of Ownership" languagecode="1033" />
                           <label description="Costo totale di possesso (TCO)" languagecode="1040" />
                           <label description="Gesamtbetriebskosten (TCO)" languagecode="1031" />
                           <label description="Coût total de possession (TCO)" languagecode="1036" />
                         </labels>
-                        <control id="op365_tco" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_tco" />
+                        <control id="op365_tco" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="op365_tco" disabled="true" uniqueid="{0c98eeca-804b-597b-85e0-617400826156}" />
                       </cell>
                     </row>
                   </rows>
@@ -498,10 +496,10 @@
                     <row>
                       <cell id="{175d13d4-7711-56a8-8cd4-8f5ad7aece8c}" showlabel="true" rowspan="8" colspan="1" auto="false">
                         <labels>
-                          <label description="Contacts" languagecode="1033" />
-                          <label description="Contatti" languagecode="1040" />
-                          <label description="Kontakte" languagecode="1031" />
-                          <label description="Contacts" languagecode="1036" />
+                          <label description="Project Suppliers" languagecode="1033" />
+                          <label description="Project Suppliers" languagecode="1040" />
+                          <label description="Project Suppliers" languagecode="1031" />
+                          <label description="Project Suppliers" languagecode="1036" />
                         </labels>
                         <control id="Contacts" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}" indicationOfSubgrid="true">
                           <parameters>
@@ -539,6 +537,119 @@
           </Handlers>
         </event>
       </events>
+      <header id="{876ee330-4eca-4bc5-9949-e20487261c2a}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{0f6c0edc-28ed-4c78-880f-213c85592bca}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{08c58ad3-58a5-4142-bf82-d249dbed15c2}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{c1e92315-54f0-40d7-970e-84c6c8ab0164}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{446c1e9e-c573-4cb7-8be0-42c4572ba571}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{8684fb3b-3242-4da5-bd24-fbc52f1eecae}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e33b1806-e230-459b-9ee6-8da4ad8e2f23}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{29fc8e66-6cdf-478d-ad35-afb7ef4cc83e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{f629eb36-d181-55eb-9378-3ad05e7bfed4}">
+          <customControl id="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}">
+            <parameters>
+              <datafieldname>op365_otd</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otd</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otd</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otd</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{6773d864-24e6-58a6-b29d-fc6493ca8dcb}">
+          <customControl id="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}">
+            <parameters>
+              <datafieldname>op365_otif</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otif</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otif</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_otif</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{0c98eeca-804b-597b-85e0-617400826156}">
+          <customControl id="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}">
+            <parameters>
+              <datafieldname>op365_tco</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_tco</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_tco</value>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="op365_OP365.ProgressField">
+            <parameters>
+              <value>op365_tco</value>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>

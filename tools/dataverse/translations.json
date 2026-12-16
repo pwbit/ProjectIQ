@@ -11798,5 +11798,25 @@
 "Externe Ressource",
 "Ressource externe",
 "Risorsa esterna"
+],
+"Supplier KPIs": [
+"Lieferanten-KPIs",
+"KPI fournisseur",
+"KPI fornitore"
+],
+"On-Time Delivery": [
+"Liefertreue (On-Time Delivery)",
+"Livraison à temps (On-Time Delivery)",
+"Consegna puntuale (On-Time Delivery)"
+],
+"On-Time In-Full": [
+"Pünktlich und vollständig (On-Time In-Full)",
+"À temps et complet (On-Time In-Full)",
+"Puntuale e completa (On-Time In-Full)"
+],
+"Total Cost of Ownership": [
+"Gesamtbetriebskosten (TCO)",
+"Coût total de possession (TCO)",
+"Costo totale di possesso (TCO)"
 ]
 }

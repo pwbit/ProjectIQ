@@ -100,7 +100,7 @@ I contatori contano solo i documenti **approvati** e si aggiornano a ogni modifi
 
 ### KPI del fornitore
 
-La sezione **Supplier KPIs** della scheda **Summary** (solo nella form Supplier) registra tre indicatori di prestazione, così che i buyer possano confrontare i fornitori sulla stessa scala. Ognuno è un numero da **0** a **100**, con al massimo due decimali, inserito dal buyer; Dataverse rifiuta un valore fuori da questo intervallo.
+La sezione **Supplier KPIs** della scheda **Summary** (solo nella form Supplier) registra tre indicatori di prestazione, così che i buyer possano confrontare i fornitori sulla stessa scala. Ognuno è un numero da **0** a **100**, con al massimo due decimali; Dataverse rifiuta un valore fuori da questo intervallo. I tre indicatori sono affiancati, con l'etichetta sopra, e ognuno è disegnato come una barra di avanzamento verde con il valore in percentuale accanto.
 
 | Campo | Significato |
 |---|---|
@@ -108,7 +108,7 @@ La sezione **Supplier KPIs** della scheda **Summary** (solo nella form Supplier)
 | **On-Time In-Full** | Quota di consegne ricevute entro la data promessa con l'intera quantità ordinata (OTIF, puntuale e completa) |
 | **Total Cost of Ownership** | Valutazione del costo totale degli acquisti dal fornitore: prezzo, logistica, qualità e servizio (TCO, costo totale di possesso) |
 
-I campi sono facoltativi e non sono calcolati dall'applicazione: aggiornali a ogni valutazione del fornitore.
+Nella form le barre sono in sola lettura: i valori arrivano da fuori della form, per esempio da un'importazione Excel degli account (**Import from Excel**), da un flow Power Automate o dalla Dataverse API. I campi sono facoltativi e non sono calcolati dall'applicazione: aggiornali a ogni valutazione del fornitore.
 
 ### Documenti del fornitore
 

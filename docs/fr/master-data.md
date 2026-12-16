@@ -100,7 +100,7 @@ Les compteurs ne comptent que les documents **approuvés** et sont mis à jour �
 
 ### KPI du fournisseur
 
-La section **Supplier KPIs** de l'onglet **Summary** (formulaire Supplier uniquement) enregistre trois indicateurs de performance, afin que les acheteurs puissent comparer les fournisseurs sur la même échelle. Chacun est un nombre de **0** à **100**, avec au plus deux décimales, saisi par l'acheteur ; Dataverse refuse une valeur hors de cet intervalle.
+La section **Supplier KPIs** de l'onglet **Summary** (formulaire Supplier uniquement) enregistre trois indicateurs de performance, afin que les acheteurs puissent comparer les fournisseurs sur la même échelle. Chacun est un nombre de **0** à **100**, avec au plus deux décimales ; Dataverse refuse une valeur hors de cet intervalle. Les trois indicateurs sont côte à côte, libellé au-dessus, chacun dessiné comme une barre de progression verte avec la valeur en pourcentage à côté.
 
 | Champ | Signification |
 |---|---|
@@ -108,7 +108,7 @@ La section **Supplier KPIs** de l'onglet **Summary** (formulaire Supplier unique
 | **On-Time In-Full** | Part des livraisons reçues à la date promise avec toute la quantité commandée (OTIF, à temps et complet) |
 | **Total Cost of Ownership** | Évaluation du coût total des achats auprès du fournisseur : prix, logistique, qualité et service (TCO, coût total de possession) |
 
-Les champs sont facultatifs et ne sont pas calculés par l'application : mettez-les à jour à chaque évaluation du fournisseur.
+Dans le formulaire, les barres sont en lecture seule : les valeurs viennent de l'extérieur du formulaire, par exemple d'une importation Excel des comptes (**Import from Excel**), d'un flux Power Automate ou de l'API Dataverse. Les champs sont facultatifs et ne sont pas calculés par l'application : mettez-les à jour à chaque évaluation du fournisseur.
 
 ### Documents du fournisseur
 
