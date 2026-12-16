@@ -96,6 +96,18 @@ The **Documents** tab lists the supplier's **compliance documents** and shows th
 
 The counters count **approved** documents only and are updated every time a document changes, and every morning by the **Daily document expiry** flow (see [Expiry and e-mails](#expiry-and-e-mails)).
 
+### Supplier KPIs
+
+The **Supplier KPIs** section of the **Summary** tab (Supplier form only) records three performance indicators, so that buyers can compare suppliers on the same scale. Each is a number from **0** to **100**, with up to two decimals, entered by the buyer; Dataverse refuses a value outside that range.
+
+| Field | Meaning |
+|---|---|
+| **On-Time Delivery** | Share of deliveries received by the promised date (OTD) |
+| **On-Time In-Full** | Share of deliveries received by the promised date with the full quantity ordered (OTIF) |
+| **Total Cost of Ownership** | Rating of the total cost of buying from the supplier: price, logistics, quality and service (TCO) |
+
+The fields are optional and are not calculated by the application: update them at each supplier evaluation.
+
 ### Supplier documents
 
 A supplier document records a compliance document you must keep for a supplier: DURC, company report (visura camerale), certifications, insurance policies, contracts and so on. Documents are entered by your staff, or uploaded by the supplier in the [supplier portal](supplier-portal.md#company-documents); in both cases the buyer decides whether a document is valid.

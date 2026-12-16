@@ -98,6 +98,18 @@ Die Registerkarte **Documents** listet die **Compliance-Dokumente** des Lieferan
 
 Die Zähler zählen nur **genehmigte** Dokumente und werden bei jeder Änderung eines Dokuments sowie jeden Morgen durch den Flow **Daily document expiry** aktualisiert (siehe [Ablauf und E-Mails](#ablauf-und-e-mails)).
 
+### Lieferanten-KPIs
+
+Der Abschnitt **Supplier KPIs** der Registerkarte **Summary** (nur im Formular Supplier) erfasst drei Leistungskennzahlen, damit Einkäufer Lieferanten auf derselben Skala vergleichen können. Jede ist eine Zahl von **0** bis **100** mit höchstens zwei Dezimalstellen, die der Einkäufer eingibt; Dataverse lehnt einen Wert außerhalb dieses Bereichs ab.
+
+| Feld | Bedeutung |
+|---|---|
+| **On-Time Delivery** | Anteil der zum zugesagten Termin erhaltenen Lieferungen (OTD, Liefertreue) |
+| **On-Time In-Full** | Anteil der zum zugesagten Termin mit der vollständigen bestellten Menge erhaltenen Lieferungen (OTIF, pünktlich und vollständig) |
+| **Total Cost of Ownership** | Bewertung der Gesamtkosten des Einkaufs beim Lieferanten: Preis, Logistik, Qualität und Service (TCO, Gesamtbetriebskosten) |
+
+Die Felder sind optional und werden nicht von der Anwendung berechnet: Aktualisieren Sie sie bei jeder Lieferantenbewertung.
+
 ### Lieferantendokumente
 
 Ein Lieferantendokument erfasst ein Compliance-Dokument, das Sie für einen Lieferanten aufbewahren müssen: DURC (italienische Bescheinigung über Sozialabgaben), Handelsregisterauszug (Visura camerale), Zertifizierungen, Versicherungspolicen, Verträge und so weiter. Dokumente werden von Ihren Mitarbeitern erfasst oder vom Lieferanten im [Lieferantenportal](supplier-portal.md#unternehmensdokumente) hochgeladen; in beiden Fällen entscheidet der Einkäufer, ob ein Dokument gültig ist.

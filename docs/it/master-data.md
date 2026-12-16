@@ -98,6 +98,18 @@ La tab **Documents** elenca i **documenti di conformità** del fornitore e mostr
 
 I contatori contano solo i documenti **approvati** e si aggiornano a ogni modifica di un documento e ogni mattina con il flusso **Daily document expiry** (vedi [Scadenze ed email](#scadenze-ed-email)).
 
+### KPI del fornitore
+
+La sezione **Supplier KPIs** della scheda **Summary** (solo nella form Supplier) registra tre indicatori di prestazione, così che i buyer possano confrontare i fornitori sulla stessa scala. Ognuno è un numero da **0** a **100**, con al massimo due decimali, inserito dal buyer; Dataverse rifiuta un valore fuori da questo intervallo.
+
+| Campo | Significato |
+|---|---|
+| **On-Time Delivery** | Quota di consegne ricevute entro la data promessa (OTD, consegna puntuale) |
+| **On-Time In-Full** | Quota di consegne ricevute entro la data promessa con l'intera quantità ordinata (OTIF, puntuale e completa) |
+| **Total Cost of Ownership** | Valutazione del costo totale degli acquisti dal fornitore: prezzo, logistica, qualità e servizio (TCO, costo totale di possesso) |
+
+I campi sono facoltativi e non sono calcolati dall'applicazione: aggiornali a ogni valutazione del fornitore.
+
 ### Documenti del fornitore
 
 Un documento del fornitore registra un documento di conformità che devi conservare: DURC, visura camerale, certificazioni, polizze assicurative, contratti e così via. I documenti vengono inseriti dal tuo personale oppure caricati dal fornitore nel [portale fornitori](supplier-portal.md#documenti-aziendali); in entrambi i casi è il buyer a decidere se un documento è valido.
