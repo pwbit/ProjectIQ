@@ -496,10 +496,10 @@
                     <row>
                       <cell id="{175d13d4-7711-56a8-8cd4-8f5ad7aece8c}" showlabel="true" rowspan="8" colspan="1" auto="false">
                         <labels>
-                          <label description="Contacts" languagecode="1033" />
-                          <label description="Contatti" languagecode="1040" />
-                          <label description="Kontakte" languagecode="1031" />
-                          <label description="Contacts" languagecode="1036" />
+                          <label description="Project Suppliers" languagecode="1033" />
+                          <label description="Project Suppliers" languagecode="1040" />
+                          <label description="Project Suppliers" languagecode="1031" />
+                          <label description="Project Suppliers" languagecode="1036" />
                         </labels>
                         <control id="Contacts" classid="{E7A81278-8635-4d9e-8D4D-59480B391C5B}" indicationOfSubgrid="true">
                           <parameters>
