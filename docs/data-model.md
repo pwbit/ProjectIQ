@@ -19,7 +19,7 @@ erDiagram
 
 | Table | Primary column | Alternate key | Notes |
 |---|---|---|---|
-| `account` (std) | name | – | + IsCustomer, IsSupplier, CustomerType, VatNumber, TaxCode, SupplierStatus, SupplierCategory, Pec, Iban, Language, PaymentTerms, ExpiredDocs, ExpiringDocs, Otd, Otif, Tco (supplier KPIs, decimal 0–100, `tools/dataverse/supplier_kpis.py`) |
+| `account` (std) | name | – | + IsCustomer, IsSupplier, CustomerType, VatNumber, TaxCode, SupplierStatus, SupplierCategory, Pec, Iban, Language, PaymentTerms, ExpiredDocs, ExpiringDocs, Otd, Otif, Tco (supplier KPIs, decimal 0–100, read-only progress bars `OP365.ProgressField` on the Supplier form, `tools/dataverse/supplier_kpis.py`) |
 | `contact` (std) | fullname | – | + IsDecisionMaker |
 | `op365_item` | Name | Code | Code, Category, Uom, UnitCost, DefaultSupplierId, Notes |
 | `op365_itemsupplier` | Name | ItemId + SupplierId | SupplierCode, Price, LeadTimeDays, MinimumLot, Notes |

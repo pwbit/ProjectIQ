@@ -100,7 +100,7 @@ Die Zähler zählen nur **genehmigte** Dokumente und werden bei jeder Änderung 
 
 ### Lieferanten-KPIs
 
-Der Abschnitt **Supplier KPIs** der Registerkarte **Summary** (nur im Formular Supplier) erfasst drei Leistungskennzahlen, damit Einkäufer Lieferanten auf derselben Skala vergleichen können. Jede ist eine Zahl von **0** bis **100** mit höchstens zwei Dezimalstellen, die der Einkäufer eingibt; Dataverse lehnt einen Wert außerhalb dieses Bereichs ab.
+Der Abschnitt **Supplier KPIs** der Registerkarte **Summary** (nur im Formular Supplier) erfasst drei Leistungskennzahlen, damit Einkäufer Lieferanten auf derselben Skala vergleichen können. Jede ist eine Zahl von **0** bis **100** mit höchstens zwei Dezimalstellen; Dataverse lehnt einen Wert außerhalb dieses Bereichs ab. Die drei Kennzahlen stehen nebeneinander, die Beschriftung darüber, jede als grüner Fortschrittsbalken mit dem Wert in Prozent daneben.
 
 | Feld | Bedeutung |
 |---|---|
@@ -108,7 +108,7 @@ Der Abschnitt **Supplier KPIs** der Registerkarte **Summary** (nur im Formular S
 | **On-Time In-Full** | Anteil der zum zugesagten Termin mit der vollständigen bestellten Menge erhaltenen Lieferungen (OTIF, pünktlich und vollständig) |
 | **Total Cost of Ownership** | Bewertung der Gesamtkosten des Einkaufs beim Lieferanten: Preis, Logistik, Qualität und Service (TCO, Gesamtbetriebskosten) |
 
-Die Felder sind optional und werden nicht von der Anwendung berechnet: Aktualisieren Sie sie bei jeder Lieferantenbewertung.
+Im Formular sind die Balken schreibgeschützt: Die Werte kommen von außerhalb des Formulars, zum Beispiel aus einem Excel-Import der Firmen (**Import from Excel**), einem Power-Automate-Flow oder der Dataverse-API. Die Felder sind optional und werden nicht von der Anwendung berechnet: Aktualisieren Sie sie bei jeder Lieferantenbewertung.
 
 ### Lieferantendokumente
 

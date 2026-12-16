@@ -98,7 +98,7 @@ The counters count **approved** documents only and are updated every time a docu
 
 ### Supplier KPIs
 
-The **Supplier KPIs** section of the **Summary** tab (Supplier form only) records three performance indicators, so that buyers can compare suppliers on the same scale. Each is a number from **0** to **100**, with up to two decimals, entered by the buyer; Dataverse refuses a value outside that range.
+The **Supplier KPIs** section of the **Summary** tab (Supplier form only) records three performance indicators, so that buyers can compare suppliers on the same scale. Each is a number from **0** to **100**, with up to two decimals; Dataverse refuses a value outside that range. The three indicators sit side by side, label above, each drawn as a green progress bar with the value in percent next to it.
 
 | Field | Meaning |
 |---|---|
@@ -106,7 +106,7 @@ The **Supplier KPIs** section of the **Summary** tab (Supplier form only) record
 | **On-Time In-Full** | Share of deliveries received by the promised date with the full quantity ordered (OTIF) |
 | **Total Cost of Ownership** | Rating of the total cost of buying from the supplier: price, logistics, quality and service (TCO) |
 
-The fields are optional and are not calculated by the application: update them at each supplier evaluation.
+The bars are read-only on the form: the values come from outside the form, for example an Excel import of the accounts (**Import from Excel**), a Power Automate flow or the Dataverse API. The fields are optional and are not calculated by the application: update them at each supplier evaluation.
 
 ### Supplier documents
 
