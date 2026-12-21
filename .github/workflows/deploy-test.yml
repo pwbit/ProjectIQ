@@ -60,13 +60,13 @@ jobs:
           $settings.EnvironmentVariables = @($settings.EnvironmentVariables | Where-Object { $_.Value })
           New-Item -ItemType Directory -Force out | Out-Null
           Set-Content out/deployment.settings.json ($settings | ConvertTo-Json -Depth 5)
-      - uses: microsoft/powerplatform-actions/actions-install@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+      - uses: microsoft/powerplatform-actions/actions-install@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
       # Dev must match main: Test gets only what was merged and installed in Dev by deploy-dev
       - name: Export Dev (unmanaged)
-        uses: microsoft/powerplatform-actions/export-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/export-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -76,7 +76,7 @@ jobs:
           solution-output-file: out/dev/OpenProject365.zip
           managed: false
       - name: Export Dev portal (unmanaged)
-        uses: microsoft/powerplatform-actions/export-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/export-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -86,13 +86,13 @@ jobs:
           solution-output-file: out/dev/OpenProject365SupplierPortal.zip
           managed: false
       - name: Unpack Dev
-        uses: microsoft/powerplatform-actions/unpack-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/unpack-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           solution-file: out/dev/OpenProject365.zip
           solution-folder: dev/solutions/OpenProject365/src
           solution-type: Unmanaged
       - name: Unpack Dev portal
-        uses: microsoft/powerplatform-actions/unpack-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/unpack-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           solution-file: out/dev/OpenProject365SupplierPortal.zip
           solution-folder: dev/solutions/OpenProject365SupplierPortal/src
@@ -115,7 +115,7 @@ jobs:
             *) echo "::error::The comparison could not run (exit $code)"; exit 1 ;;
           esac
       - name: Set solution version in Dev
-        uses: microsoft/powerplatform-actions/set-online-solution-version@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/set-online-solution-version@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -124,7 +124,7 @@ jobs:
           name: OpenProject365
           version: 1.0.${{ github.run_number }}.0
       - name: Export managed from Dev
-        uses: microsoft/powerplatform-actions/export-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/export-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -134,7 +134,7 @@ jobs:
           solution-output-file: out/OpenProject365_managed.zip
           managed: true
       - name: Import into target
-        uses: microsoft/powerplatform-actions/import-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/import-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ env.TARGET_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -151,7 +151,7 @@ jobs:
           use-deployment-settings-file: true
           deployment-settings-file: out/deployment.settings.json
       - name: Set portal solution version in Dev
-        uses: microsoft/powerplatform-actions/set-online-solution-version@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/set-online-solution-version@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -160,7 +160,7 @@ jobs:
           name: OpenProject365SupplierPortal
           version: 1.0.${{ github.run_number }}.0
       - name: Export portal managed from Dev
-        uses: microsoft/powerplatform-actions/export-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/export-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ secrets.PP_ENVIRONMENT_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
@@ -170,7 +170,7 @@ jobs:
           solution-output-file: out/OpenProject365SupplierPortal_managed.zip
           managed: true
       - name: Import portal into target
-        uses: microsoft/powerplatform-actions/import-solution@6e91314a9c6e694ea5c894fe8c40e09d73aa892b # v1
+        uses: microsoft/powerplatform-actions/import-solution@d91d4b677db8335c09ca2d3846898a7332a0ab30 # v1
         with:
           environment-url: ${{ env.TARGET_URL }}
           app-id: ${{ secrets.PP_CLIENT_ID }}
